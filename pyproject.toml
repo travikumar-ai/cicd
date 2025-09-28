@@ -1,0 +1,31 @@
+ [build-system]
+ requires = ["flit_core >=3.2,<4"]
+ build-backend = "flit_core.buildapi"
+ 
+ [project]
+ name = "cicd"
+ version = "0.1.0"
+ description = "CICD project to test the cicd pipeline"
+ authors = [
+     {name = "travikumar", email = "travikumar3456@gmail.com"},
+ ]
+ readme = "README.md"
+ requires-python = ">=3.8"
+ classifiers = [
+     "Programming Language :: Python :: 3",
+ ]
+ # Add your project's core dependencies here.
+ # These are the packages your library needs to run.
+ # They replace the `install_requires` from setup.py.
+ dependencies = [
+    "loguru",
+    "typer",
+    "python-dotenv",
+    "tqdm",
+ ]
+ 
+ [project.urls]
+ "Homepage" = "https://github.com/travikumar-ai/cicd" # Replace with your project's URL
+ 
+ [tool.flit.module]
+ name = "src"
